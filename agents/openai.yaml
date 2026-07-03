@@ -1,0 +1,4 @@
+interface:
+  display_name: "Project Git Management"
+  short_description: "Ensure every project is committed and pushed"
+  default_prompt: "Use $project-git-management to ensure this project has a remote Git repository and sync completed work."
