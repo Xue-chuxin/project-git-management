@@ -1,5 +1,7 @@
 # Project Git Management Skill
 
+中文 | [English](./README_EN.md)
+
 一个用于 Codex 的通用项目 Git 管理 Skill：让每个项目都自动进入规范的 Git 管理流程，并在配置好远程平台后自动创建 GitHub / Gitee / CNB 仓库、设置 `origin`、提交并推送阶段性成果。
 
 ## 功能特性
